@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <title>Artist Management</title>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <div class="bg-secondary text-white text-center p-4 w-100">
+        <h2 class="mb-0">Artist Management</h2>
+    </div>
+
+
+    <div class="container mt-5 mb-5">
+
+        <!-- Artist Form Section -->
+        <div class="card p-4">
+
+            <!-- Add Artist Heading -->
+            <div class="bg-info text-white p-3 mb-4 w-100">
+                <h4 class="mb-0">Add Artist</h4>
+            </div>
+
+            <form id="artistForm">
+
+                <div class="form-row">
+
+                    <div class="form-group col-md-6">
+                        <label>First Name</label>
+                        <input type="text" id="fname" class="form-control" placeholder="Enter first name">
+                    </div>
+
+                    <div class="form-group col-md-6">
+                        <label>Last Name</label>
+                        <input type="text" id="lname" class="form-control" placeholder="Enter last name">
+                    </div>
+
+                    <div class="form-group col-md-6">
+                        <label>Email Address</label>
+                        <input type="text" id="email" class="form-control" placeholder="Enter email">
+                    </div>
+
+                    <div class="form-group col-md-6">
+                        <label>Contact Number</label>
+                        <input type="text" id="contact" class="form-control" placeholder="Enter contact">
+                    </div>
+
+                    <div class="form-group col-md-6">
+                        <label>Art Category</label>
+                        <select id="artType" class="form-control">
+
+                            <option value="">Select Art Type</option>
+                            <option value="Painting">Painting</option>
+                            <option value="Drawing">Drawing</option>
+                            <option value="Sketching">Sketching</option>
+                            <option value="Photography">Photography</option>
+                            <option value="Sculpture">Sculpture</option>
+                            <option value="Digital Art">Digital Art</option>
+
+                        </select>
+                    </div>
+
+                    <div class="form-group col-md-6">
+                        <label>Experience</label>
+                        <input type="text" id="experience" class="form-control" placeholder="Enter experience">
+                    </div>
+
+                </div>
+
+                <!-- Add Button -->
+                <button type="submit" id="submitBtn" class="btn btn-secondary btn-block">
+                    + Add Artist
+                </button>
+
+                <!-- Update Button -->
+                <button type="button" id="updateBtn" class="btn btn-primary btn-block d-none">
+                    Update Artist
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Artist List Section -->
+        <div class="mt-4">
+
+            <!-- Our Artists Heading -->
+            <div class="bg-info text-white p-3 mb-3 w-100">
+                <h4 class="mb-0">Our Artists</h4>
+            </div>
+
+            <ul class="list-group" id="artistList"></ul>
+
+        </div>
+
+    </div>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    
+    <script src="./assets/js/app.js"></script>
+
+</body>
+
+</html>
